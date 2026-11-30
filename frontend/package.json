@@ -48,7 +48,7 @@
     "eslint": "^10.15.0",
     "eslint-config-next": "^16.4.6",
     "jsdom": "31.0.1",
-    "storybook": "10.6.6",
+    "storybook": "10.6.9",
     "typescript": "^6.0.3",
     "vite": "8.3.5",
     "vitest": "^5.1.1"
