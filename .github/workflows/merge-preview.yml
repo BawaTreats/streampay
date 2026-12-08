@@ -94,7 +94,7 @@ jobs:
         run: bash scripts/merge_preview.sh --report "$RUNNER_TEMP/merge-preview.md" $CARGO_FLAG
 
       - name: Upload the report
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: merge-preview-${{ github.run_id }}
           path: ${{ runner.temp }}/merge-preview.md
