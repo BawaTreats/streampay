@@ -697,7 +697,7 @@ jobs:
 
       - name: "[sdk:conformance] Upload failure artifacts"
         if: ${{ always() && !cancelled() && github.event_name == 'pull_request' && steps.paths.outputs.sdk == 'true' && failure() }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: sdk-conformance
           path: sdks/conformance/out
